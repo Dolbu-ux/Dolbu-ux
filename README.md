@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Dolbu-ux/Dolbu-ux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dolbu-ux-dark.svg"><img src="assets/project-dolbu-ux-light.svg" width="49%" alt="Dolbu-ux"></picture></a>&nbsp;<a href="https://github.com/Dolbu-ux/sistem-donasi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sistem-donasi-dark.svg"><img src="assets/project-sistem-donasi-light.svg" width="49%" alt="sistem-donasi"></picture></a>
-
-<a href="https://github.com/Dolbu-ux/Tugas_Grafika"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-tugas-grafika-dark.svg"><img src="assets/project-tugas-grafika-light.svg" width="49%" alt="Tugas_Grafika"></picture></a>&nbsp;<a href="https://github.com/Dolbu-ux/wewb"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-wewb-dark.svg"><img src="assets/project-wewb-light.svg" width="49%" alt="wewb"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
